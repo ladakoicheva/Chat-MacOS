@@ -1,0 +1,238 @@
+.btn {
+  background-color: grey;
+  width: 50px;
+  transition: all 1s;
+
+  height: 30px;
+}
+
+.btn:hover {
+  background-color: aqua;
+  width: 250px;
+
+  height: 100px;
+}
+
+.rond {
+  width: 50px;
+  height: 50px;
+  background-color: blueviolet;
+  border-radius: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+
+
+
+  animation-timing-function: linear;
+  /* animation-name: circl; */
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+
+}
+
+@keyframes circl {
+  0% {
+    top: 0;
+    left: 0;
+  }
+
+  25% {
+    left: calc(100% - 50px);
+    top: 0;
+  }
+
+  50% {
+    top: calc(100% - 50px);
+    left: calc(100% - 50px);
+    background-color: brown;
+  }
+
+  75% {
+    top: calc(100% - 50px);
+    left: 0;
+  }
+
+  /* 
+  100% {
+    left: 0;
+    top: 0;
+  } */
+}
+
+
+.cub {
+  width: 50vw;
+  height: 50vh;
+  background-color: burlywood;
+  position: fixed;
+  top: 25vh;
+  left: 25vw;
+}
+
+.train {
+  position: absolute;
+  top: -100px;
+  left: calc(100% - 200px);
+  height: 100px;
+  width: 200px;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-name: train;
+  animation-direction: alternate-reverse;
+
+}
+
+.trainimg {
+  width: 100%;
+  height: 100%;
+}
+
+.train-smoke {
+  position: absolute;
+  top: -35%;
+  left: 0px;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-name: smoke;
+  animation-duration: 3s;
+  animation-direction: reverse;
+}
+
+@keyframes smoke {
+  0% {
+    opacity: 0.9;
+    transform: translateY(0) scaleY(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-100px) scaleY(2);
+  }
+}
+
+
+
+@keyframes train {
+  20% {
+    top: -100px;
+    left: -150px;
+    transform: rotate(0);
+  }
+
+  25% {
+    top: -100px;
+    left: -150px;
+    transform: rotate(-90deg);
+  }
+
+  45% {
+    top: 100%;
+    left: -150px;
+    transform: rotate(-90deg);
+  }
+
+  50% {
+    top: 100%;
+    left: -150px;
+    transform: rotate(-180deg);
+  }
+
+  70% {
+    top: 100%;
+    left: calc(100% - 50px);
+    transform: rotate(-180deg);
+  }
+
+  75% {
+    top: 100%;
+    left: calc(100% - 50px);
+    transform: rotate(-270deg);
+  }
+
+  90% {
+    top: -100px;
+    left: calc(100% - 50px);
+    transform: rotate(-270deg);
+  }
+
+  95% {
+    top: -100px;
+    left: calc(100% - 50px);
+    transform: rotate(-360deg);
+  }
+
+  100% {
+    top: -100px;
+    left: calc(100% - 200px);
+    transform: rotate(-360deg);
+
+  }
+
+}
+
+
+
+/* ------- */
+
+
+.elem {
+  width: 40px;
+  height: 40px;
+  background-color: green;
+  position: fixed;
+  top: 0;
+
+  animation-name: fall;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+
+@keyframes fall{
+
+  100%{
+    top: 130%;
+  }
+}
+
+.elem-1 {
+  left: 120px;
+  animation-duration: 7s;
+  top: -100px;
+}
+
+.elem-2 {
+  left: 300px;
+  animation-duration: 3s;
+  top: -60px;
+}
+
+.elem-3 {
+  left: 400px;
+  animation-duration: 7s;
+  top: -100px;
+}
+
+
+.elem-4 {
+  left: 200px;
+  animation-duration: 4s;
+  top: -50px;
+}
+
+.elem-5 {
+  left: 600px;
+  animation-duration: 6s;
+  top: -90px;
+}
+
+
+.elem-6 {
+  left: 700px;
+  animation-duration: 2.5s;
+  top: -70px;
+}
